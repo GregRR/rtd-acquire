@@ -71,6 +71,7 @@ Makefile
 # Intentionally never committed.
 .claudeignore
 .rtd-acquire-local/
+notes/
 
 # Temporary files
 *.tmp
